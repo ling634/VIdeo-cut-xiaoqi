@@ -1,0 +1,11 @@
+@font-face{font-family:'Adu Sans';font-style:normal;font-weight:100 900;src:url(fonts/NotoSansSC.ttf) format('truetype')}
+*{box-sizing:border-box;margin:0;padding:0;text-shadow:none!important;box-shadow:none!important}
+html,body,#stage{width:1080px;height:2400px;overflow:hidden;background:#000}
+body{font-family:'Adu Sans',Arial,sans-serif;-webkit-font-smoothing:antialiased;color:#fff}
+#stage{position:relative}#world{position:absolute;inset:0;transform-origin:540px 1200px}#fx{position:absolute;inset:0;pointer-events:none}
+.sc{position:absolute;inset:0;overflow:hidden;display:none;background:#000}.e{position:absolute;left:0;top:0;white-space:nowrap}
+.ep-text{white-space:pre-wrap;overflow-wrap:normal;word-break:normal;text-wrap:balance;line-height:1.18;font-weight:550;letter-spacing:0;color:#fff}
+.ep-focus{color:#f5d575;font-weight:750}.ep-frame{display:block;object-fit:contain}.phrase{font-family:Arial,'Adu Sans',sans-serif;font-style:italic;font-weight:650;line-height:1.12}
+
+/* Only optional original/replay captions get a thin outline */
+.original-dialogue-text{white-space:pre-wrap;line-height:1.22;letter-spacing:0;text-align:center;font-weight:500;color:#fff;paint-order:stroke fill;text-shadow:none;box-shadow:none;word-break:normal;overflow-wrap:normal}

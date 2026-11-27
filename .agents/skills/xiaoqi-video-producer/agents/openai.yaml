@@ -1,0 +1,4 @@
+interface:
+  display_name: "小栖视频制作"
+  short_description: "领取未处理录屏，沿用小栖模板分析内容并完成英语视频制作"
+  default_prompt: "使用 $xiaoqi-video-producer 和小栖默认模板，剪辑下一条未处理的视频"
